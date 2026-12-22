@@ -3,6 +3,10 @@ dist/
 build/
 .env
 .env.local
+.env.*
+!.env.example
+# publico (so VITE_API_URL), usado no build
+!apps/web/.env.production
 *.log
 .DS_Store
 Thumbs.db
